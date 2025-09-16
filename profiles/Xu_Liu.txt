@@ -1,0 +1,95 @@
+Senior Software Engineer
+Xu Liu
+xuliu8532@gmail.com
+(929) 214-1172
+Cypress, TX, US
+https://www.linkedin.com/in/xu-liu-970a55336/
+
+Summary:
+Experienced Senior Software Engineer with a decade of expertise in JavaScript, React, Node.js, Python, and C#. Adept at creating, developing, and managing scalable web applications, prioritizing performance, user-centric design, and leveraging the latest technologies. Demonstrated success in leading development teams, enhancing code efficiency, and consistently delivering robust, high-quality software solutions.
+
+
+Professional Experience:
+
+Senior Software Engineer at Indeed: 09/2023 – 02/2025
+• Led the development of a customer-facing application using TypeScript, Next.js, and React, Python, Django delivering an enhanced user experience.
+• Improved application SEO and performance by 30% through technical optimizations, stakeholder collaboration, and consultations with Google SEO specialists.
+• Built Python Django directory search service and session managing Node service, implemented messaging system using Redis.
+• Implemented caching mechanism on search and filters to reduce the database load and response time.
+• Redesigned a backend microservice using Fastify and led the successful migration of infrastructure from Google Cloud Platform (GCP) to Amazon Web Services (AWS).
+• Ensured code quality and reliability with 80% test coverage using React Testing Library and Playwright.
+
+
+Senior Frontend Engineer at Coinbase: 06/2020 – 08/2023
+• Technologies: React, Next.js, D3.js, Chart.js, Python, Django, Redux, TypeScript, MUI, Auth0, JWT, Nest.js, GraphQL, Apollo Federation, React Native, Microservices, Web3, Ether.js, Tatum, Alchemy.
+• Engineered complex real-time data visualizations using React, Next.js, D3.js, Chart.js, and Redux to deliver dynamic and scalable user interfaces for Kraken's trading platform.
+• Maintained and optimized the legacy Django service for payment handling.
+• Developed cross-platform iOS and Android trading applications using React Native, with full responsibility for implementing push notifications to enhance user engagement.
+• Executed secure on-chain and off-chain transactions utilizing Ether.js, Web3.js, and Tatum SDK, ensuring reliable and efficient blockchain operations.
+• Designed and implemented a robust authentication workflow leveraging Auth0 and JWT for secure user access, while developing Node.js and Python microservices and webhooks to handle critical withdrawal and deposit processes.
+• Increased frontend application maintainability and scalability by creating reusable components and a performant architecture.
+
+
+Senior Consultant at Amazon: 02/2019 – 05/2020
+• Designed and developed backend schemas and queries for a GraphQL microservice, ensuring efficient data retrieval and scalability.
+• Developed a customer-facing micro-frontend web application using React, TypeScript, Recoil, and Redux-Saga to deliver a dynamic user experience.
+• Built responsive, fully functional UI components and reusable elements leveraging Material-UI (MUI) for design consistency.
+• Integrated telephony services with real-time notifications to drive revenue growth and enhance customer engagement.
+• Implemented and monitored analytics services, leveraging Sentry and AWS CloudWatch to support production and ensure system stability.
+
+
+Software Development Engineer at Microsoft: 07/2015 – 06/2018
+• Assisted in the development of web applications using React, TypeScript and C#, contributing to feature rollouts that improved product usability.
+• Collaborated closely with cross-functional teams, integrating front-end Angular components with back-end Golang and Python services to provide seamless user experiences.
+• Optimized existing APIs and built new RESTful services using Golang, reducing response times by 30% and enhancing overall system performance.
+• Monitored application performance using Azure Monitor and worked with the team to resolve incidents quickly to meet SLA requirements.
+• Gained hands-on experience with CI/CD pipelines in Azure DevOps, assisting in the deployment of application updates with minimal downtime.
+
+
+Skills:
+Apollo
+ASP.NET
+AWS
+AWS Lambda
+Azure
+Azure Devops
+Blockchain
+C#
+Caching
+Chart.js
+CloudWatch
+CSS
+Cypress
+D3.js
+Django
+EC2
+ELB
+Gatsby
+GCP
+Golang
+Google
+BigQuery
+GraphQL
+JavaScript
+Jest
+jQuery
+JWT
+Kafka
+Karma
+MongoDB
+MariaDB
+Microsoft SQL Server
+Mocha
+NestJS
+Next.js
+PHP
+PostgreSQL
+Python
+React
+React Native
+Redis
+
+
+Education:
+Bachelor of Science, Computer Science (09/2010 – 06/2014)
+Texas A&M University

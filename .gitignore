@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+pip-selfcheck.json
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+pytestdebug.log
+
+# IDEs and editors
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vscode/
+*.swp
+*.swo
+
+# dotenv environment variable files
+.env
+.env.*
+
+# Python-misc
+*.pyo
+*.pyd
+
+# PDF or other output files
+*.pdf
+
+# OS/thumbnail files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# requirements from pip freeze (if you want to hand-maintain a minimal one)
+#requirements.txt
